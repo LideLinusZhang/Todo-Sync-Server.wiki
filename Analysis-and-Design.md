@@ -1,0 +1,1 @@
+We design this server to provide RESTful APIs, so all interactions are just HTTP requests in which data can be transmitted as JSON strings in the body and authentication credentials can be embedded in the header. This creates a very clear dataflow between CLI and Web Service.
