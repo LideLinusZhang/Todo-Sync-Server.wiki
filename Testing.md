@@ -1,0 +1,1 @@
+The Server is tested when GUI and Web Service are manually tested. Since GUI and Web Service eventually call all the RESTful APIs provided by the server, if their functionalities are warranted, the Server is correct.
